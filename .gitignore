@@ -1,0 +1,10 @@
+# Entorno virtual
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Archivos del sistema
+.DS_Store
+*.pyc
